@@ -88,5 +88,5 @@
   <img src="https://capsule-render.vercel.app/api?type=waving&height=70&section=footer" width="100%" />
 </p>
 
-              [![GitHub Streak](https://streak-stats.demolab.com?user=SAI-2509&theme=dark&hide_border=true)](https://git.io/streak-stats)
+  [![GitHub Streak](https://streak-stats.demolab.com?user=SAI-2509&theme=dark&hide_border=true)](https://git.io/streak-stats)
 
